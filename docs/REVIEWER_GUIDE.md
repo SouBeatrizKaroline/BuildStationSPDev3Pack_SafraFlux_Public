@@ -36,6 +36,9 @@ Browser behavior is a manual review step; the Node.js tests do not automate the 
 
 ## Media status
 
+Three visually reviewed, fictional demo screenshots are available in [the gallery](GALLERY.md). They illustrate captured sessions of the hosted product and may differ from the current deployment.
+
+
 The live demo is the primary visual reference. No verified YouTube URL is supplied in this repository. Do not invent a video link or present an illustrative graphic as a screenshot.
 
 Before adding screenshots, capture only the public fictional demo, inspect the full image for personal information and document which screen it shows. Before linking a video, check that reviewers can access it without requesting permission.

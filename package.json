@@ -7,7 +7,8 @@
   "license": "MIT",
   "scripts": {
     "test": "node --test",
-    "demo": "node examples/run-demo.js"
+    "demo": "node examples/run-demo.js",
+    "examples:check": "node examples/check-fixtures.js"
   },
   "engines": {
     "node": ">=22"

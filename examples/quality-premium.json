@@ -1,0 +1,31 @@
+{
+  "synthetic": true,
+  "currency": "USDC",
+  "total": "1000",
+  "premium_percent": "10",
+  "producers": [
+    {
+      "name": "Producer A",
+      "kg": "600",
+      "points": "80"
+    },
+    {
+      "name": "Producer B",
+      "kg": "400",
+      "points": "90"
+    }
+  ],
+  "expected": [
+    {
+      "base": "540",
+      "premium": "57.142857",
+      "total": "597.142857"
+    },
+    {
+      "base": "360",
+      "premium": "42.857143",
+      "total": "402.857143"
+    }
+  ],
+  "executes_payment": false
+}

@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "amount": "10",
+  "receipts": [
+    {
+      "amount": "3000000"
+    }
+  ],
+  "expected": {
+    "received": "3",
+    "outstanding": "7",
+    "excess": "0",
+    "status": "Parcial"
+  },
+  "note": "Receipt amounts are smallest units, not decimal USDC. No on-chain verification is performed."
+}

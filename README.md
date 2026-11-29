@@ -48,6 +48,14 @@ npm run demo
 
 For the browser lab, serve this repository with a local static HTTP server and open `index.html`. See [code documentation](docs/CODE.md) for setup, interfaces and limitations.
 
+## Screenshots
+
+[View the reviewed fictional demo gallery](docs/GALLERY.md).
+
+![SafraFlux public demo overview with fictional data](docs/images/demo-overview.png)
+
+Screenshots show the hosted product demo, not the smaller standalone lab. Example values reflect the captured session.
+
 ## Review and contribute
 
 - [Reviewer guide](docs/REVIEWER_GUIDE.md)
@@ -58,6 +66,10 @@ For the browser lab, serve this repository with a local static HTTP server and o
 Automated checks run the public tests, fictional CLI example and browser-script syntax check. No production credentials or deployment steps are used. The tests cover the public subset only.
 
 ## Documentation
+
+- [Public JavaScript module reference](docs/PUBLIC_API.md)
+- [Release scope and publication boundaries](docs/RELEASE_SCOPE.md)
+- [Reviewed demo gallery](docs/GALLERY.md)
 
 - [Public code and local setup](docs/CODE.md)
 - [Product and user workflow](docs/PRODUCT.md)

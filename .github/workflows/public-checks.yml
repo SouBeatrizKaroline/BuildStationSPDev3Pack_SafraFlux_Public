@@ -28,3 +28,5 @@ jobs:
         run: npm run demo
       - name: Check browser script syntax
         run: node --check public-demo.js
+      - name: Verify synthetic fixtures
+        run: npm run examples:check
