@@ -55,3 +55,9 @@ This function assumes trusted, normalized inputs. It neither fetches nor verifie
 `demoSplit(total, producers, premium, asset)` supports USDC calculation and a quantity-only ZEC simulation using eight decimal places. This is not Zcash network integration or a wallet.
 
 The state is in-memory demo data. These functions are not authentication, authorization, persistence or payment services.
+
+## Other reviewed public helpers
+
+`normalizePhone(value, country = "international")` and `formatPhone(value)` in `src/phone.js` normalize or display supplied phone-like strings. They do not validate ownership, reachability or real-world assignment.
+
+`workspaceIcon(name)` in `src/ui/workspace-icons.js` returns decorative SVG from a fixed set of paths. Unknown names fall back to the overview shape. It does not interpolate caller-supplied markup.

@@ -8,9 +8,14 @@
   "scripts": {
     "test": "node --test",
     "demo": "node examples/run-demo.js",
-    "examples:check": "node examples/check-fixtures.js"
+    "examples:check": "node examples/check-fixtures.js",
+    "serve": "node tools/serve.mjs",
+    "test:browser": "playwright test"
   },
   "engines": {
     "node": ">=22"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
   }
 }

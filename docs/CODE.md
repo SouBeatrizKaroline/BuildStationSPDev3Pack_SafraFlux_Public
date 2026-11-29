@@ -62,3 +62,11 @@ The base pool is allocated by quantity. The premium pool is allocated by quantit
 ## License
 
 The extracted source retains the original project's MIT license in [LICENSE](../LICENSE).
+
+## Additional reviewed utilities
+
+- `src/phone.js`: phone input normalization and formatting; no contacts, encryption or messaging.
+- `src/ui/workspace-icons.js`: fixed decorative SVG icons with a fallback; no application permissions or network operations.
+- `tools/serve.mjs`: allowlisted local static server for the public lab.
+
+See [hosting and browser tests](HOSTING.md) and [known limitations](KNOWN_LIMITATIONS.md).

@@ -35,6 +35,14 @@ A coffee lot contains 100 kg: Producer A supplies 60 kg and Producer B supplies 
 
 See the [worked example](docs/ALLOCATION_EXAMPLE.md) and [synthetic JSON fixture](examples/allocation-demo.json).
 
+## Public and private repository scope
+
+This repository contains the reviewed public version of SafraFlux. Some components remain in a separate private repository for information-security reasons, including authentication/session implementation, wallet-sensitive operations, production configuration and internal operational integrations.
+
+The public code, fictional examples, screenshots and documentation support evaluation without exposing those components. This repository does not reproduce the complete production system.
+
+For a legitimate project review, collaboration or technical evaluation, request access to the private materials at [1aspiraqualquer@gmail.com](mailto:1aspiraqualquer@gmail.com). Please describe your purpose and the access you need. Access is subject to the owner's review and may be limited to the materials appropriate for that request. Credentials, wallet secrets and real user data are not shared through this process.
+
 ## Public code
 
 A standalone subset is included: decimal arithmetic, quantity/quality allocation, invoice arithmetic, CSV export and synthetic demo state. The repository also includes a small browser allocation lab.
@@ -46,7 +54,7 @@ npm test
 npm run demo
 ```
 
-For the browser lab, serve this repository with a local static HTTP server and open `index.html`. See [code documentation](docs/CODE.md) for setup, interfaces and limitations.
+For the browser lab, run `npm run serve` and open `http://127.0.0.1:4173`. See [code documentation](docs/CODE.md) for setup, interfaces and limitations.
 
 ## Screenshots
 
@@ -66,6 +74,12 @@ Screenshots show the hosted product demo, not the smaller standalone lab. Exampl
 Automated checks run the public tests, fictional CLI example and browser-script syntax check. No production credentials or deployment steps are used. The tests cover the public subset only.
 
 ## Documentation
+
+- [Request private access](docs/PRIVATE_ACCESS.md)
+
+- [Known limitations](docs/KNOWN_LIMITATIONS.md)
+- [Hosting and browser tests](docs/HOSTING.md)
+- [Public changelog](CHANGELOG.md)
 
 - [Public JavaScript module reference](docs/PUBLIC_API.md)
 - [Release scope and publication boundaries](docs/RELEASE_SCOPE.md)
