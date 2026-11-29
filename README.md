@@ -48,6 +48,15 @@ npm run demo
 
 For the browser lab, serve this repository with a local static HTTP server and open `index.html`. See [code documentation](docs/CODE.md) for setup, interfaces and limitations.
 
+## Review and contribute
+
+- [Reviewer guide](docs/REVIEWER_GUIDE.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security reporting](SECURITY.md)
+- [Public code checks](https://github.com/SouBeatrizKaroline/BuildStationSPDev3Pack_SafraFlux_Public/actions/workflows/public-checks.yml)
+
+Automated checks run the public tests, fictional CLI example and browser-script syntax check. No production credentials or deployment steps are used. The tests cover the public subset only.
+
 ## Documentation
 
 - [Public code and local setup](docs/CODE.md)
