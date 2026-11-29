@@ -1,35 +1,60 @@
 # SafraFlux
 
-Solana-powered agricultural payment tracking and clear statements for producers.
+**Organized agricultural receipts. Clear shares for every producer.**
 
-## Overview
+SafraFlux helps agricultural cooperatives connect collective sales, payment receipts and each farmer's share. Coffee is the initial use case.
 
-SafraFlux helps agricultural cooperatives connect collective sales, payment receipts and each farmer’s share. Coffee is the initial use case.
+[Try the English demo](https://safraflux.soubeatrizkaroline.workers.dev/demo.html?lang=en) · [Open the application](https://safraflux.soubeatrizkaroline.workers.dev/) · [Project overview](https://safraflux.soubeatrizkaroline.workers.dev/project.html?lang=en) · [Meet SheBuilds](https://shebuilds-safraflux.vercel.app/)
 
-## Main features
+## The problem
 
-- Organize producers and agricultural batches.
-- Track payment requests and receipts in USDC on Solana.
-- Calculate allocations based on delivered quantities and quality premiums.
-- Present individual statements for farmer review.
-- Explore the product through a demonstration with fictional data.
+A collective sale needs more than a receipt: the cooperative must connect it to a production lot, identify each producer's contribution and explain the allocation. SafraFlux brings those steps into a shared operational workflow.
 
-## Public demonstration
+## Product capabilities
 
-[Try the demo](https://safraflux.soubeatrizkaroline.workers.dev/demo.html?lang=en)
+| Area | Purpose |
+| --- | --- |
+| Producers | Organize the participants in a cooperative's operation. |
+| Agricultural lots | Connect a product, harvest and quantity to a lot. |
+| Payment requests | Track expected receipts in USDC on Solana by lot. |
+| Allocation | Calculate shares from delivered quantities and quality-premium inputs. |
+| Producer statements | Present the calculation behind each farmer's share. |
+| Public demo | Explore the workflow with fictional data, without signing in. |
 
-[Visit the project website](https://safraflux.soubeatrizkaroline.workers.dev/project.html?lang=en)
+The public demo illustrates the workflow; it does not demonstrate real payment settlement or production readiness. Calculating an allocation does not transfer funds.
 
-[Meet SheBuilds](https://shebuilds-safraflux.vercel.app/)
+## A simple example
+
+A coffee lot contains 100 kg: Producer A supplies 60 kg and Producer B supplies 40 kg. With a fictional receipt of 1,000 USDC and no quality premium:
+
+| Producer | Quantity | Share | Allocation |
+| --- | --- | --- | --- |
+| A | 60 kg | 60% | 600 USDC |
+| B | 40 kg | 40% | 400 USDC |
+| Total | 100 kg | 100% | 1,000 USDC |
+
+See the [worked example](docs/ALLOCATION_EXAMPLE.md) and [synthetic JSON fixture](examples/allocation-demo.json).
+
+## Documentation
+
+- [Product and user workflow](docs/PRODUCT.md)
+- [Demo walkthrough](docs/DEMO_GUIDE.md)
+- [Conceptual architecture and technology](docs/ARCHITECTURE.md)
+- [Hackathon scope, evidence and limitations](docs/HACKATHON.md)
+- [Public information and security boundaries](docs/PUBLIC_INFORMATION.md)
 
 ## Technology overview
 
-Solana, USDC, JavaScript, TypeScript, Vite and Cloudflare.
+Solana, USDC, JavaScript, TypeScript, Vite and Cloudflare. This public repository documents the product; it does not contain the full deployed application or instructions to reproduce the private deployment.
 
-## Development
+## Development status
 
 SafraFlux started before the Dev3pack Global Hackathon. Work during the hackathon added research and voice tools, an operations assistant, analysis-history integration, an educational practice game and mobile-wallet integration modules. Live partner-service and device validation remain in progress.
 
-## About this repository
+A documented module is not proof of a completed integration. See [hackathon scope](docs/HACKATHON.md) for the distinction between demonstrated behavior and work requiring validation.
 
-This repository provides a basic public presentation of SafraFlux for the Dev3pack Build Station São Paulo.
+## About
+
+Public project presentation for Dev3pack Build Station São Paulo.
+
+Created by [Beatriz Karoline Cordeiro da Silva](https://github.com/SouBeatrizKaroline).

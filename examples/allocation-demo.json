@@ -1,0 +1,29 @@
+{
+  "description": "Synthetic quantity-only allocation example; no real payment.",
+  "synthetic": true,
+  "currency": "USDC",
+  "lot": {
+    "code": "DEMO-COFFEE-001",
+    "product": "coffee",
+    "quantity_kg": 100
+  },
+  "receipt_amount": 1000,
+  "quality_premium": 0,
+  "fees": 0,
+  "producers": [
+    {
+      "label": "Producer A",
+      "quantity_kg": 60,
+      "expected_share": 0.6,
+      "expected_allocation": 600
+    },
+    {
+      "label": "Producer B",
+      "quantity_kg": 40,
+      "expected_share": 0.4,
+      "expected_allocation": 400
+    }
+  ],
+  "expected_total_allocation": 1000,
+  "executes_payment": false
+}
