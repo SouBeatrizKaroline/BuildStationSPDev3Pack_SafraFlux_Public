@@ -35,8 +35,22 @@ A coffee lot contains 100 kg: Producer A supplies 60 kg and Producer B supplies 
 
 See the [worked example](docs/ALLOCATION_EXAMPLE.md) and [synthetic JSON fixture](examples/allocation-demo.json).
 
+## Public code
+
+A standalone subset is included: decimal arithmetic, quantity/quality allocation, invoice arithmetic, CSV export and synthetic demo state. The repository also includes a small browser allocation lab.
+
+Use Node.js 22 or later; no dependency installation is required:
+
+```sh
+npm test
+npm run demo
+```
+
+For the browser lab, serve this repository with a local static HTTP server and open `index.html`. See [code documentation](docs/CODE.md) for setup, interfaces and limitations.
+
 ## Documentation
 
+- [Public code and local setup](docs/CODE.md)
 - [Product and user workflow](docs/PRODUCT.md)
 - [Demo walkthrough](docs/DEMO_GUIDE.md)
 - [Conceptual architecture and technology](docs/ARCHITECTURE.md)
@@ -45,7 +59,7 @@ See the [worked example](docs/ALLOCATION_EXAMPLE.md) and [synthetic JSON fixture
 
 ## Technology overview
 
-Solana, USDC, JavaScript, TypeScript, Vite and Cloudflare. This public repository documents the product; it does not contain the full deployed application or instructions to reproduce the private deployment.
+Solana, USDC, JavaScript, TypeScript, Vite and Cloudflare. This public repository includes documentation and an executable calculation/demo subset. It does not contain the full deployed application or instructions to reproduce the private deployment.
 
 ## Development status
 

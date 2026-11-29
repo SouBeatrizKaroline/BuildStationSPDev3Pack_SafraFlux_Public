@@ -1,0 +1,15 @@
+{
+  "name": "safraflux-public",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone public SafraFlux calculation and synthetic demo modules",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/run-demo.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

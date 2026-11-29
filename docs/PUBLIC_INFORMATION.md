@@ -7,6 +7,7 @@
 - Functional workflow and a conceptual architecture.
 - Fictional allocation inputs and expected results.
 - Development status and known validation gaps.
+- Reviewed calculation and synthetic-demo source modules, a standalone browser lab and focused tests.
 
 ## Keep out of public submissions
 

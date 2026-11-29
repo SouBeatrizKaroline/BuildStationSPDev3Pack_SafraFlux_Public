@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SafraFlux | Public allocation lab</title>
+<link rel="stylesheet" href="./public-demo.css">
+<script type="module" src="./public-demo.js"></script>
+</head>
+<body>
+<main>
+<header><span class="badge">PUBLIC CODE DEMO � FICTIONAL DATA</span><h1>SafraFlux</h1><p>Clear shares for every producer.</p></header>
+<section><h2>Allocation lab</h2><p>Explore quantity-based shares and an optional quality premium. This calculation does not send money.</p>
+<form id="allocation-form">
+<div class="inputs"><label>Total receipt (USDC)<input id="amount" type="text" inputmode="decimal" value="1000" required maxlength="40"></label><label>Quality premium (%)<input id="premium" type="text" inputmode="decimal" value="0" required maxlength="6"></label></div>
+<div class="table-wrap"><table><thead><tr><th>Producer</th><th>Quantity (kg)</th><th>Quality points (0-100)</th></tr></thead><tbody id="producers">
+<tr><td>Producer A</td><td><input name="kg-a" aria-label="Producer A quantity in kg" value="60" required maxlength="40"></td><td><input name="points-a" aria-label="Producer A quality points" value="80" required maxlength="6"></td></tr>
+<tr><td>Producer B</td><td><input name="kg-b" aria-label="Producer B quantity in kg" value="40" required maxlength="40"></td><td><input name="points-b" aria-label="Producer B quality points" value="90" required maxlength="6"></td></tr>
+</tbody></table></div>
+<button type="submit">Calculate allocation</button>
+</form>
+<p id="error" role="alert"></p>
+<div id="result" aria-live="polite"></div>
+<button id="download" type="button" hidden>Download example CSV</button>
+</section>
+<aside><h2>How the premium works</h2><p>The base pool is allocated by kilograms. The quality-premium pool is allocated by kilograms multiplied by quality points. Integer arithmetic preserves the total down to the smallest unit.</p><p>Inputs and results stay in this page's memory. No accounts, wallet connection or API keys are required. CSV files are generated on your device.</p><p>Validation messages in the extracted calculation module retain the original Portuguese wording.</p></aside>
+<footer><a href="https://safraflux.soubeatrizkaroline.workers.dev/demo.html?lang=en">Full public product demo</a> � <a href="./docs/CODE.md">Code documentation</a></footer>
+</main>
+</body></html>

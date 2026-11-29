@@ -31,7 +31,7 @@ Receipt tracking connects payment information to a lot. Producer quantities and 
 
 ## Scope of this repository
 
-This is a documentation repository with a synthetic example fixture. It does not include the complete application source, a deployable contract package, production configuration or a verified deployment recipe. The technology list should not be interpreted as proof of an audit or a production-grade integration.
+This repository includes public documentation, extracted calculation/demo modules, a standalone browser allocation lab, tests and synthetic fixtures. See [CODE.md](CODE.md). It does not include the complete application source, a deployable contract package, production configuration or a verified deployment recipe. The technology list should not be interpreted as proof of an audit or a production-grade integration.
 
 ## Validation still needed
 
